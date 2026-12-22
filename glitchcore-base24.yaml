@@ -1,0 +1,36 @@
+system: "base24"
+name: "Glitchcore"
+slug: "glitchcore"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- cathode void & chalk polygon neutral ramp ---
+  base00: "#141013" # Cathode Charcoal   - default background
+  base01: "#1F1920" # Bezel Slate        - lighter background
+  base02: "#403057" # Scanline Selection - selection background
+  base03: "#8B7D94" # Static Ash         - comments / muted
+  base04: "#BCB1C4" # Phosphor Dust      - dark foreground
+  base05: "#ECE6EE" # Chalk Polygon      - default foreground
+  base06: "#F6F2F8" # Shard Highlight    - light foreground
+  base07: "#FFFFFF" # Peak Luma          - brightest foreground
+
+  # --- analog carrier & phosphor glitch accents ---
+  base08: "#FF607E" # Signal Tear Coral  - red / error
+  base09: "#E6A45C" # Degauss Amber      - orange / constants
+  base0A: "#D4F350" # Error Chartreuse   - yellow / classes / warning
+  base0B: "#6CE0A8" # Memory Leak Mint   - green / strings / success
+  base0C: "#45E0EE" # Rutt-Etra Cyan     - cyan / support
+  base0D: "#7EA6F2" # Carrier Cobalt     - blue / functions / info
+  base0E: "#A991FF" # Glitch Periwinkle  - magenta / keywords / accent
+  base0F: "#B07D78" # Oxide Tape         - brown / deprecated
+
+  # --- base24 extension ---
+  base10: "#0E0B0E" # Dead Carrier       - darker background
+  base11: "#090709" # Null Void          - darkest background
+  base12: "#FF94AA" # Peak Tear Rose     - bright red
+  base13: "#E8FF8A" # Phosphor Lime      - bright yellow
+  base14: "#92F0C2" # Bright Leak Mint   - bright green
+  base15: "#8DF3FA" # Carrier Ice        - bright cyan
+  base16: "#A2C2FF" # Sky Scanline       - bright blue
+  base17: "#C5B5FF" # Chroma Bloom       - bright magenta

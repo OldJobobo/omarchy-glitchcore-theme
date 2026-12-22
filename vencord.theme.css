@@ -1,0 +1,131 @@
+/**
+ * @name Glitchcore
+ * @author OldJobobo
+ * @description Cathode charcoal, coral sync marks and a cyan channel indicator.
+ * @version 1.0.0
+ */
+
+/* The dark variants share the same palette. Keep light popouts independent. */
+:is(.theme-dark, .theme-darker, .theme-midnight) {
+  --gc-charcoal: #141013;
+  --gc-bezel: #1f1920;
+  --gc-well: #0e0b0e;
+  --gc-selection: #403057;
+  --gc-ink: #ece6ee;
+  --gc-label: #bcb1c4;
+  --gc-periwinkle: #a991ff;
+  --gc-ice: #8df3fa;
+  --gc-cyan: #45e0ee;
+  --gc-coral: #ff607e;
+  --gc-mint: #6ce0a8;
+  --gc-lime: #d4f350;
+  --gc-signal: linear-gradient(90deg, #a991ff 0% 20%, #c5b5ff 28%, #ff607e 36%, #ffffff 48%, #45e0ee 74%);
+
+  --background-base-lowest: #090709;
+  --background-base-lower: var(--gc-well);
+  --background-base-low: var(--gc-charcoal);
+  --background-surface-high: var(--gc-bezel);
+  --background-surface-higher: var(--gc-bezel);
+  --background-surface-highest: var(--gc-selection);
+  --background-primary: var(--gc-charcoal);
+  --background-secondary: var(--gc-well);
+  --background-secondary-alt: var(--gc-bezel);
+  --background-tertiary: #090709;
+  --background-floating: var(--gc-bezel);
+  --background-accent: var(--gc-selection);
+  --background-mod-subtle: #a991ff0d;
+  --background-mod-normal: #a991ff19;
+  --background-mod-strong: #a991ff30;
+  --chat-background: var(--gc-charcoal);
+  --chat-background-default: var(--gc-charcoal);
+  --channeltextarea-background: var(--gc-bezel);
+  --input-background: var(--gc-well);
+  --background-code: var(--gc-well);
+  --border-subtle: #a991ff26;
+  --border-normal: #a991ff45;
+  --border-strong: #a991ff70;
+  --border-focus: var(--gc-cyan);
+  --focus-primary: var(--gc-cyan);
+
+  --header-primary: #ffffff;
+  --header-secondary: var(--gc-label);
+  --text-default: var(--gc-ink);
+  --text-normal: var(--gc-ink);
+  --text-strong: #ffffff;
+  --text-subtle: var(--gc-label);
+  --text-muted: #8b7d94;
+  --text-link: var(--gc-cyan);
+  --text-brand: #c5b5ff;
+  --text-invert: var(--gc-charcoal);
+  --text-code: var(--gc-ink);
+  --text-code-keyword: var(--gc-periwinkle);
+  --text-code-string: var(--gc-mint);
+  --text-code-builtin: var(--gc-cyan);
+  --text-code-comment: #8b7d94;
+  --text-code-title: var(--gc-lime);
+  --text-code-addition: var(--gc-mint);
+  --text-code-deletion: var(--gc-coral);
+  --channels-default: var(--gc-label);
+  --channel-icon: var(--gc-label);
+  --channel-text-area-placeholder: #8b7d94;
+  --icon-default: var(--gc-label);
+  --icon-strong: var(--gc-ink);
+  --icon-muted: #8b7d94;
+  --interactive-normal: var(--gc-label);
+  --interactive-hover: var(--gc-ice);
+  --interactive-active: #ffffff;
+  --interactive-text-default: var(--gc-label);
+  --interactive-text-hover: var(--gc-ice);
+  --interactive-text-active: #ffffff;
+  --interactive-icon-default: var(--gc-label);
+  --interactive-icon-hover: var(--gc-ice);
+  --interactive-icon-active: var(--gc-cyan);
+  --interactive-background-hover: #a991ff1c;
+  --interactive-background-selected: var(--gc-selection);
+  --interactive-background-active: var(--gc-selection);
+
+  --brand-500: var(--gc-periwinkle);
+  --brand-360: #c5b5ff;
+  --control-primary-background-default: var(--gc-periwinkle);
+  --control-primary-background-hover: #c5b5ff;
+  --control-primary-background-active: var(--gc-cyan);
+  --control-primary-text-default: var(--gc-charcoal);
+  --control-primary-text-hover: var(--gc-charcoal);
+  --control-primary-text-active: var(--gc-charcoal);
+  --control-primary-icon-default: var(--gc-charcoal);
+  --control-primary-icon-hover: var(--gc-charcoal);
+  --control-primary-icon-active: var(--gc-charcoal);
+  --status-online: var(--gc-mint);
+  --status-positive: var(--gc-mint);
+  --status-speaking: var(--gc-cyan);
+  --status-warning: var(--gc-lime);
+  --status-danger: var(--gc-coral);
+  --icon-status-online: var(--gc-mint);
+  --icon-status-idle: var(--gc-lime);
+  --icon-status-dnd: var(--gc-coral);
+  --text-feedback-critical: #ff94aa;
+  --text-feedback-positive: var(--gc-mint);
+  --text-feedback-warning: var(--gc-lime);
+  --text-feedback-info: var(--gc-ice);
+
+  --message-background-hover: #a991ff0b;
+  --message-mentioned-background-default: #d4f3500e;
+  --message-mentioned-background-hover: #d4f35019;
+  --message-reacted-background-default: var(--gc-selection);
+  --message-reacted-text-default: var(--gc-ice);
+  --mention-background: #a991ff2e;
+  --mention-foreground: #c5b5ff;
+  --scrollbar-auto-thumb: #8b7d9480;
+  --scrollbar-thin-thumb: #8b7d9480;
+  --scrollbar-auto-track: transparent;
+  --scrollbar-thin-track: transparent;
+}
+
+/* Channel controls only. Leave message rows, embeds and calls untouched. */
+:is(.theme-dark, .theme-darker, .theme-midnight) nav a[href^="/channels/"][aria-current="page"] {
+  background-color: var(--gc-selection);
+  box-shadow: inset 2px 0 var(--gc-cyan);
+}
+:is(.theme-dark, .theme-darker, .theme-midnight) section[aria-label] > [class^="titleWrapper_"] {
+  background: var(--gc-signal) left bottom / 100% 2px no-repeat;
+}

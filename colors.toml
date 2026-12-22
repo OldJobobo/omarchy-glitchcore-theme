@@ -1,0 +1,67 @@
+# Glitchcore — Surreal shattered architecture, analog Rutt-Etra carrier wave,
+# and leaking Oooze memory buffers. Base24 dark palette by OldJobobo.
+mode = "dark"
+
+accent = "#a991ff"               # base0E glitch periwinkle
+active_border_color = "#a991ff"
+active_tab_background = "#403057"
+cursor = "#ffffff"               # base07 peak luma
+selection = "#403057"            # base02 scanline selection
+selection_foreground = "#ffffff" # base07
+selection_background = "#403057" # base02
+muted = "#8b7d94"                # base03 static ash
+
+bg = "#141013"
+background = "#141013"           # base00 cathode charcoal
+lighter_bg = "#1f1920"
+lighter_background = "#1f1920"   # base01 bezel slate
+dark_bg = "#0e0b0e"
+dark_background = "#0e0b0e"      # base10 dead carrier
+darker_bg = "#090709"
+darker_background = "#090709"    # base11 null void
+
+fg = "#ece6ee"
+foreground = "#ece6ee"           # base05 chalk polygon
+dark_fg = "#bcb1c4"
+dark_foreground = "#bcb1c4"      # base04 phosphor dust
+light_fg = "#f6f2f8"
+light_foreground = "#f6f2f8"     # base06 shard highlight
+bright_fg = "#ffffff"
+bright_foreground = "#ffffff"    # base07 peak luma
+
+red = "#ff607e"                  # base08 signal tear coral
+orange = "#e6a45c"               # base09 degauss amber
+yellow = "#d4f350"               # base0A error chartreuse
+green = "#6ce0a8"                # base0B memory leak mint
+cyan = "#45e0ee"                 # base0C rutt-etra cyan
+blue = "#7ea6f2"                 # base0D carrier cobalt
+magenta = "#a991ff"              # base0E glitch periwinkle
+brown = "#b07d78"                # base0F oxide tape
+
+bright_red = "#ff94aa"           # base12 peak tear rose
+bright_yellow = "#e8ff8a"        # base13 phosphor lime
+bright_green = "#92f0c2"         # base14 bright leak mint
+bright_cyan = "#8df3fa"          # base15 carrier ice
+bright_blue = "#a2c2ff"          # base16 sky scanline
+bright_magenta = "#c5b5ff"       # base17 chroma bloom
+
+hyprland_active_border = "rgb(a991ff) rgb(a991ff) rgb(c5b5ff) rgb(ff607e) rgb(ffffff) rgb(8df3fa) rgb(45e0ee) rgb(45e0ee) 28deg"
+hyprland_inactive_border = "rgba(403057aa)"
+
+# ANSI mirror for consumers that read color0-color15.
+color0 = "#141013"
+color1 = "#ff607e"
+color2 = "#6ce0a8"
+color3 = "#d4f350"
+color4 = "#7ea6f2"
+color5 = "#a991ff"
+color6 = "#45e0ee"
+color7 = "#ece6ee"
+color8 = "#8b7d94"
+color9 = "#ff94aa"
+color10 = "#92f0c2"
+color11 = "#e8ff8a"
+color12 = "#a2c2ff"
+color13 = "#c5b5ff"
+color14 = "#8df3fa"
+color15 = "#ffffff"
